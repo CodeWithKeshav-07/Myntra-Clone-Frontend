@@ -1,0 +1,88 @@
+{
+  "items": [
+    {
+      "id": "001",
+      "img": "IMGs/img1.webp",
+      "company": "Amrit TopWear",
+      "item_name": "Regular Fit Casual Shirt",
+      "rating": { "stars": 2.9, "noOfReview": 150 },
+      "return_period": 14,
+      "delivery_date": "30 June,2026",
+      "price": { "current_price": 498, "original_price": 2499, "discount": 80 }
+    },
+    {
+      "id": "002",
+      "img": "IMGs/img2.webp",
+      "company": "HRX by Hrithik Roshan",
+      "item_name": "Unisex Back To School Shoes",
+      "rating": { "stars": 4.3, "noOfReview": 3100 },
+      "return_period": 14,
+      "delivery_date": "30 June,2026",
+      "price": { "current_price": 999, "original_price": 3699, "discount": 73 }
+    },
+    {
+      "id": "008",
+      "img": "IMGs/img8.webp",
+      "company": "CULT",
+      "item_name": "Men Running SportsShoes",
+      "rating": { "stars": 4.2, "noOfReview": 150 },
+      "return_period": 14,
+      "delivery_date": "30 June,2026",
+      "price": { "current_price": 2619, "original_price": 4399, "discount": 40 }
+    },
+    {
+      "id": "003",
+      "img": "IMGs/img3.webp",
+      "company": "Realme",
+      "item_name": "Buds T310 RMA2303 Headphones",
+      "rating": { "stars": 4.4, "noOfReview": 16200 },
+      "return_period": 14,
+      "delivery_date": "30 June,2026",
+      "price": { "current_price": 2399, "original_price": 3999, "discount": 20 }
+    },
+    {
+      "id": "004",
+      "img": "IMGs/img4.webp",
+      "company": "Red Tape",
+      "item_name": "Leather Two Fold Wallet",
+      "rating": { "stars": 4.6, "noOfReview": 2400 },
+      "return_period": 14,
+      "delivery_date": "30 June,2026",
+      "price": { "current_price": 659, "original_price": 2999, "discount": 78 }
+    },
+    {
+      "id": "005",
+      "img": "IMGs/img5.webp",
+      "company": "Safari",
+      "item_name": "Accent Large Trolley Suitcase",
+      "rating": { "stars": 4.4, "noOfReview": 13500 },
+      "return_period": 14,
+      "delivery_date": "30 June,2026",
+      "price": {
+        "current_price": 3199,
+        "original_price": 13699,
+        "discount": 80
+      }
+    },
+    {
+      "id": "006",
+      "img": "IMGs/img6.webp",
+      "company": "sekyo",
+      "item_name": "Waterproof Smart Watches",
+      "rating": { "stars": 4.7, "noOfReview": 7 },
+      "return_period": 14,
+      "delivery_date": "30 June,2026",
+      "price": { "current_price": 2394, "original_price": 3999, "discount": 40 }
+    },
+    {
+      "id": "007",
+      "img": "IMGs/img7.webp",
+      "company": "Googo Gaaga",
+      "item_name": "Pack Of 3 Cotton Joggers",
+      "rating": { "stars": 4.5, "noOfReview": 4700 },
+      "return_period": 14,
+      "delivery_date": "30 June,2026",
+      "price": { "current_price": 553, "original_price": 3000, "discount": 82 }
+    }
+  ]
+}
